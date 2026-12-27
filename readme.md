@@ -10,7 +10,7 @@ I build **practical Agentic AI services** and explore **local SLM inference & se
 #### Highlighted Work & Open-Source
 - **[ggml-org/llama.cpp PR #34464](https://github.com/ggml-org/llama.cpp/pull/34464)** *(Open PR · Issue [#34050](https://github.com/ggml-org/llama.cpp/issues/34050))* — Submitted C++ patch (under review) proposing sub-second (1 s → 100 ms) HTTP client-cancellation polling in `llama-server`, with C++/pytest regression tests and Linux `schedstat` overhead benchmarks
 - **[Skylark Rita](https://github.com/I-kotori/Skylark-Rita-Release)** — Live 4-node hybrid local-SLM & MCP agent service (closed beta, ~30–40 active users) combining deterministic Python API tools (~0.21 s) with local Qwen intent routing (~2.3–2.4 s), SQLite WAL crash recovery, and automated regression tests
-- **[YouTube Comment Clustering & Opinion Analysis](https://github.com/I-kotori/OSSP_CSC4004_03_10)** *(리네이밍 후 URL 갱신)* — FastAPI + SQLite opinion-clustering pipeline (custom NumPy cosine DBSCAN + local `gemma4:e4b` summarization with deterministic TF-IDF fallback)
+- **[YouTube Comment Clustering & Opinion Analysis]([https://github.com/I-kotori/OSSP_CSC4004_03_10](https://github.com/I-kotori/youtube-opinion-clustering))** — FastAPI + SQLite opinion-clustering pipeline (custom NumPy cosine DBSCAN + local `gemma4:e4b` summarization with deterministic TF-IDF fallback)
 - **[CoELA-Lite on AI2-THOR](https://github.com/I-kotori/ithor-coela-multi-agent-research)** — Lightweight two-agent cooperative simulation with structured per-step JSON decision telemetry and plan/execution visualization
 - **[BOJ 34726 (DRS)](https://github.com/I-kotori/BOJ-34726)** — Problem archive authored for the 2025 Dongguk University Programming Contest
 
